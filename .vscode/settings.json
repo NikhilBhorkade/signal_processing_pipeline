@@ -1,0 +1,4 @@
+{
+    "cmake.sourceDirectory": "/home/nik/signal_processing_pipeline/signal_processing_lib",
+    "C_Cpp.default.compileCommands": "/home/nik/signal_processing_pipeline/signal_processing_lib/build/compile_commands.json"
+}
