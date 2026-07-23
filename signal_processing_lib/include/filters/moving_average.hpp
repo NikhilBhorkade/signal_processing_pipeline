@@ -5,7 +5,6 @@
 
 #include <vector>
 #include <cstddef>
-#include <cstdint>
 #include <algorithm>
 #include <stdexcept>
 
@@ -21,7 +20,7 @@ public:
           window_size_(window_size),
           index_(0),
           count_(0),
-          sum_(0)
+          sum_(T{})
     {
         if (window_size == 0)
         {
@@ -46,14 +45,14 @@ public:
 
         index_ = (index_ + 1) % window_size_;
 
-        return static_cast<T>(sum_ / static_cast<int64_t>(count_));
+        return sum_ / static_cast<T>(count_);
     }
 
     void reset() override
     {
         std::fill(buffer_.begin(), buffer_.end(), T{});
 
-        sum_ = 0;
+        sum_ = T{};
         count_ = 0;
         index_ = 0;
     }
@@ -67,7 +66,7 @@ private:
 
     std::size_t count_;
 
-    int64_t sum_;
+    T sum_;
 };
 
 } // namespace signal_processing

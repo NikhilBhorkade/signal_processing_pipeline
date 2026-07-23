@@ -16,3 +16,14 @@ cmake_install.cmake
 *.o
 *.so
 *.a
+
+# Large datasets and output files in root folder
+filtered_output.csv
+cpp_filter_result.png
+report.md
+
+# General heavy extensions
+*.csv
+*.png
+*.jpg
+*.jpeg

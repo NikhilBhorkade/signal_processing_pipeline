@@ -32,3 +32,9 @@ pybind11_add_module(signal_processing_cpp
 target_link_libraries(signal_processing_cpp
     PRIVATE signal_processing_lib
 )
+
+add_executable(dataset_filter
+    examples/dataset_filter.cpp
+)
+
+target_include_directories(dataset_filter PRIVATE include)
